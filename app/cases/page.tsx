@@ -140,7 +140,7 @@ export default function CasesPage() {
           >
             神奈川まごころ整理センター
           </p>
-          <p>〒242-0002 神奈川県大和市福田5丁目4-11</p>
+          <p>〒242-0024 神奈川県大和市福田5丁目4-11</p>
           <p style={{ marginTop: 12 }}>
             <a
               href={INSTAGRAM_URL}
